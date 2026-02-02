@@ -1,1 +1,10 @@
 # -program-to-calculate-mean-of-a-given-list-of-numbers.
+from statistics import mean
+L=[2,58,95,999,65,32,15,1,7,45]
+m=mean(L)
+print("Mean of list is:",m)
+
+OUTPUT:
+
+Mean of list is: 131.9
+
